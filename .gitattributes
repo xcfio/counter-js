@@ -1,0 +1,14 @@
+# JSON
+*.json linguist-detectable=true
+
+# JavaScript
+*.js linguist-detectable=false
+*.cjs linguist-detectable=false
+*.mjs linguist-detectable=false
+*.jsx linguist-detectable=false
+
+# XML
+*.xml linguist-detectable=false
+
+# HTML
+*.html linguist-detectable=false
